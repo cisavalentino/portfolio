@@ -30,8 +30,8 @@ push to main ──► check job ──────────────► d
 
 ```bash
 python3 tools/check.py site          # same checks as CI
-# PDF: open site/index.html in Chromium and print, or:
-chrome --headless --no-pdf-header-footer --print-to-pdf=portfolio.pdf site/index.html
+# PDF: open site/portofolio.html in Chromium and print, or:
+chrome --headless --no-pdf-header-footer --print-to-pdf=portfolio.pdf site/portofolio.html
 ```
 
-Certificates that contain personal data (date of birth, home addresses) are shown as text only.
+Personal data on certificates (date of birth, home addresses) is masked before publishing.

@@ -41,6 +41,8 @@ def check(root):
             if u.scheme or ref.startswith("#"):
                 continue  # external links and in-page anchors are not files
             path = os.path.join(root, unquote(u.path))
+            if os.path.isdir(path):
+                path = os.path.join(path, "index.html")
             if not os.path.isfile(path):
                 errors.append(f"{page}: missing file {ref}")
             elif path.endswith((".jpg", ".png")) and os.path.getsize(path) > MAX_KB * 1024:
