@@ -1,0 +1,43 @@
+name: Check and deploy
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check links, images and alt text
+        run: python3 tools/check.py site
+
+  deploy:
+    needs: check
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment:
+      name: production
+      url: https://cisavalentino.digital
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up SSH
+        run: |
+          install -m 700 -d ~/.ssh
+          echo "${{ secrets.DEPLOY_KEY }}" > ~/.ssh/deploy && chmod 600 ~/.ssh/deploy
+          echo "${{ secrets.DEPLOY_KNOWN_HOSTS }}" > ~/.ssh/known_hosts
+      - name: Upload site
+        run: rsync -az --delete -e "ssh -i ~/.ssh/deploy -o IdentitiesOnly=yes" site/ "${{ secrets.DEPLOY_TARGET }}:/var/www/portfolio/"
+      - name: Verify deployed files match the commit
+        run: |
+          local_sum=$(cd site && find . -type f -print0 | sort -z | xargs -0 sha256sum | sha256sum)
+          remote_sum=$(ssh -i ~/.ssh/deploy -o IdentitiesOnly=yes "${{ secrets.DEPLOY_TARGET }}" \
+            'cd /var/www/portfolio && find . -type f -print0 | sort -z | xargs -0 sha256sum | sha256sum')
+          echo "local  $local_sum"; echo "remote $remote_sum"
+          test "$local_sum" = "$remote_sum"
