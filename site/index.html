@@ -31,7 +31,7 @@ nav a.l:hover{color:var(--ink)}
 #theme{background:none;border:1px solid var(--line);color:var(--muted);border-radius:6px;font:12px var(--mono);padding:4px 8px;cursor:pointer}
 .hero{min-height:min(calc(100vh - 56px),820px);display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:center;padding:48px 0}
 .hero h1{font-size:clamp(38px,6vw,72px);line-height:.98;letter-spacing:-.035em;margin:18px 0 24px;font-weight:800;text-transform:uppercase}
-.hero h1 em{font-style:normal;color:var(--accent)}
+.hero h1 em{font-style:normal}
 .hero p{color:var(--muted);max-width:560px;margin:0 0 28px;font-size:18px}
 .hero figure{margin:0;position:relative}
 .hero figure img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px;filter:grayscale(.2)}
@@ -39,13 +39,13 @@ nav a.l:hover{color:var(--ink)}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
 .btn{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;padding:12px 18px;border:1px solid var(--line);border-radius:4px}
 .btn.p{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.btn:hover{border-color:var(--accent)}
+.btn:hover{border-color:var(--ink)}
 section{padding:96px 0;border-top:1px solid var(--line)}
 .head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:40px}
 h2{font-size:clamp(30px,4.5vw,52px);line-height:1.05;letter-spacing:-.03em;margin:10px 0 0;text-transform:uppercase;font-weight:800;max-width:760px}
 .about{display:grid;grid-template-columns:1fr 1.3fr;gap:56px}
 .about blockquote{margin:0;font-size:clamp(22px,2.6vw,30px);line-height:1.3;letter-spacing:-.01em;font-weight:500}
-.about blockquote em{font-style:normal;color:var(--accent)}
+.about blockquote em{font-style:normal}
 .about p{color:var(--muted);margin:0 0 18px}
 .stack{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
 .stack span{font-family:var(--mono);font-size:12px;border:1px solid var(--line);padding:6px 10px;border-radius:4px;color:var(--muted)}
@@ -55,15 +55,15 @@ h2{font-size:clamp(30px,4.5vw,52px);line-height:1.05;letter-spacing:-.03em;margi
 .stats b{display:block;font-size:28px;letter-spacing:-.02em}
 .stats span{color:var(--muted);font-size:14px}
 .work{display:grid;gap:0;border-top:1px solid var(--line)}
-.item{display:grid;grid-template-columns:90px 1.2fr 1fr;gap:32px;padding:36px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.item{display:grid;grid-template-columns:1.2fr 1fr;gap:32px;padding:36px 0;border-bottom:1px solid var(--line);text-decoration:none}
 .item h3{font-size:clamp(22px,2.6vw,30px);line-height:1.15;letter-spacing:-.02em;margin:8px 0 12px}
 .item p{color:var(--muted);margin:0}
 .item dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:0;align-self:start}
 .item dt{font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--muted);text-transform:uppercase;padding-top:3px}
 .item dd{margin:0;font-size:15px}
-.item .go{grid-column:2/4;font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.item .go{grid-column:1/3;font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
 .item a{color:var(--accent);text-decoration:none}
-.item .shot{grid-column:2/4;display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr));gap:8px}
+.item .shot{grid-column:1/3;display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr));gap:8px}
 .item .shot img{width:100%;height:260px;object-fit:cover;border-radius:4px}
 .gal{columns:4 220px;column-gap:10px}
 .gal figure{margin:0 0 10px;break-inside:avoid}
@@ -76,11 +76,11 @@ h2{font-size:clamp(30px,4.5vw,52px);line-height:1.05;letter-spacing:-.03em;margi
 .exp span{color:var(--muted)}
 .press{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .press a,.press .card{display:block;padding:26px;border:1px solid var(--line);border-radius:4px;text-decoration:none;background:var(--surface)}
-.press a:hover{border-color:var(--accent)}
+.press a:hover{border-color:var(--muted)}
 .press h3{font-size:20px;margin:10px 0 6px;letter-spacing:-.01em}
 .press p{margin:0;color:var(--muted);font-size:15px}
 .contact h2{max-width:none}
-.contact .big{font-size:clamp(26px,4.4vw,56px);font-weight:800;letter-spacing:-.03em;text-decoration:none;border-bottom:2px solid var(--accent)}
+.contact .big{font-size:clamp(22px,3.2vw,40px);font-weight:700;letter-spacing:-.02em;text-decoration:none;border-bottom:2px solid var(--ink)}
 .contact .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
 footer{padding:28px 0 48px;border-top:1px solid var(--line)}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
@@ -109,8 +109,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <header class="wrap hero" id="top">
   <div>
-    <span class="mono">01 / IT Support · Network Engineer · Programmer</span>
-    <h1>Saya menjaga sistem tetap <em>jalan.</em> Lalu membangun alat agar tidak mudah rusak.</h1>
+    <span class="mono">Surabaya · IT Support · Network Engineer</span>
+    <h1>IT support, jaringan, dan otomasi.</h1>
     <p>Saya Cisa Valentino, lulusan S1 Teknologi Informasi Telkom University Surabaya (summa cum laude). Selama 17 bulan saya merawat jaringan, server, dan CCTV kampus. Sekarang saya juga membangun pipeline, otomasi, dan aplikasi yang dipakai sehari-hari.</p>
     <div class="cta">
       <a class="btn p" href="#karya">Lihat karya</a>
@@ -125,10 +125,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </header>
 
 <section id="karya"><div class="wrap">
-  <div class="head"><div><span class="mono">02 / Karya pilihan</span><h2>Yang saya kerjakan dan bangun.</h2></div></div>
+  <div class="head"><div><h2>Karya pilihan</h2></div></div>
   <div class="work">
     <div class="item">
-      <span class="mono">01 / 04</span>
       <div><span class="mono">Infrastruktur · PuTI Telkom University</span>
         <h3>Kapasitas lab dari 600 Mbps ke 1 Gbps</h3>
         <p>Internet laboratorium tertahan di 600 Mbps. Saya menelusuri jalur koneksinya sampai menemukan perangkat keras yang menjadi bottleneck. Setelah diganti, kapasitasnya naik ke 1 Gbps (+66%). Di unit yang sama saya menangani 2–4 tiket per hari dan ikut mengawal pembangunan infrastruktur gedung lab 4 lantai.</p></div>
@@ -136,7 +135,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <div class="shot"><img loading="lazy" src="img/puti2.jpg" alt="Merapikan kabel jaringan di rak server PuTI"><img loading="lazy" src="img/puti1.jpg" alt="Memeriksa perangkat di ruang server"><img loading="lazy" src="img/koordinasi-vendor3.jpg" alt="Koordinasi dengan vendor saat pembangunan infrastruktur lab"></div>
     </div>
     <div class="item">
-      <span class="mono">02 / 04</span>
+      
       <div><span class="mono">DevOps · CI/CD</span>
         <h3>Situs ini dideploy oleh pipeline-nya sendiri</h3>
         <p>Setiap perubahan diperiksa otomatis (tautan, gambar, teks alternatif), lalu dikirim ke server Linux lewat SSH memakai user khusus tanpa sudo. Setelah itu checksum setiap file dicocokkan dengan isi commit.</p></div>
@@ -144,7 +143,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <a class="go" href="https://github.com/cisavalentino/portfolio">Lihat repositori &amp; riwayat pipeline →</a>
     </div>
     <div class="item">
-      <span class="mono">03 / 04</span>
+      
       <div><span class="mono">Aplikasi bisnis · Live</span>
         <h3>KasirKu: kasir dan stok untuk toko</h3>
         <p>Point of sale dengan scan barcode, shift kasir, purchase order, stock opname, dan laporan laba/rugi. Saya membangun dan mendeploy-nya sendiri di server Linux dengan Caddy, PHP-FPM, dan MariaDB.</p></div>
@@ -153,7 +152,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <a class="go" href="https://kasirkuy.shop/">Kunjungi kasirkuy.shop →</a>
     </div>
     <div class="item">
-      <span class="mono">04 / 04</span>
+      
       <div><span class="mono">Riset IIoT · Scopus</span>
         <h3>Edge Tani: fertigasi presisi di Raspberry Pi</h3>
         <p>Sistem yang membaca sensor lewat Modbus RS485, mencampur nutrisi, menyiram sesuai kelembapan, dan memutuskan larutan sisa didaur ulang atau dibuang, semuanya berjalan lokal tanpa bergantung pada cloud. Saya menjadi penulis pertama dan mempresentasikannya di ICoSI ke-10.</p></div>
@@ -166,7 +165,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </div></section>
 
 <section id="tentang"><div class="wrap">
-  <div class="head"><div><span class="mono">03 / Tentang</span><h2>Dari support ke sistem.</h2></div></div>
+  <div class="head"><div><h2>Tentang</h2></div></div>
   <div class="about">
     <blockquote>Saya paling tertarik pada jarak antara <em>"harusnya jalan"</em> dan <em>"kenapa tidak jalan?"</em></blockquote>
     <div>
@@ -185,7 +184,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </div></section>
 
 <section id="pengalaman"><div class="wrap">
-  <div class="head"><div><span class="mono">04 / Pengalaman</span><h2>Perjalanan singkat.</h2></div></div>
+  <div class="head"><div><h2>Pengalaman</h2></div></div>
   <div class="exp">
     <div><span>Jul – Okt 2026</span><b>Web3 Developer (Freelance)</b><span>Bot, dashboard, dan tools on-chain untuk 3 klien</span></div>
     <div><span>Jan 2025 – Mei 2026</span><b>Staff Infrastruktur &amp; Jaringan</b><span>PuTI Telkom University Surabaya</span></div>
@@ -197,7 +196,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </div></section>
 
 <section id="lapangan"><div class="wrap">
-  <div class="head"><div><span class="mono">05 / Di lapangan</span><h2>Bukan cuma di depan layar.</h2></div></div>
+  <div class="head"><div><h2>Di lapangan</h2></div></div>
   <div class="gal">
     <figure><img loading="lazy" src="img/puti3.jpg" alt="Memantau CCTV kampus di PuTI"><figcaption>Memantau CCTV kampus di PuTI</figcaption></figure>
     <figure><img loading="lazy" src="img/koordinasi-vendor2.jpg" alt="Pembangunan infrastruktur lab bersama vendor"><figcaption>Pembangunan infrastruktur lab bersama vendor</figcaption></figure>
@@ -215,7 +214,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </div></section>
 
 <section id="sorotan"><div class="wrap">
-  <div class="head"><div><span class="mono">06 / Sorotan</span><h2>Sorotan.</h2></div></div>
+  <div class="head"><div><h2>Sorotan</h2></div></div>
   <div class="press">
     <div class="card">
       <img loading="lazy" src="img/penerimaan-wisudawan.jpg" alt="Menerima penghargaan Wisudawan Berprestasi">
@@ -239,8 +238,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </div></section>
 
 <section id="kontak" class="contact"><div class="wrap">
-  <span class="mono">07 / Kontak</span>
-  <h2>Mari bicara.</h2>
+  
+  <h2>Kontak</h2>
   <p style="color:var(--muted);max-width:560px">Terbuka untuk posisi IT Support, Network Engineer, dan IT Infrastructure.</p>
   <a class="big" href="mailto:cisavalentinocahyar@gmail.com">cisavalentinocahyar@gmail.com</a>
   <div class="row">

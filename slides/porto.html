@@ -11,7 +11,7 @@
 body{margin:0;font:18px/1.5 Inter,sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .s{width:1440px;height:810px;position:relative;overflow:hidden;background:#fff;padding:64px 80px 90px;page-break-after:always;display:flex;flex-direction:column}
 .s:last-child{page-break-after:auto}
-.k{font:500 13px "JetBrains Mono",monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+.k{font-size:14px;font-weight:500;color:var(--muted)}
 h1{font-size:76px;line-height:1;letter-spacing:-.035em;margin:0;font-weight:800}
 h2{font-size:44px;line-height:1.08;letter-spacing:-.025em;margin:10px 0 28px;font-weight:800}
 h3{font-size:22px;margin:0 0 6px;letter-spacing:-.01em}
@@ -19,17 +19,16 @@ p{margin:0}
 .mut{color:var(--muted)}
 img{display:block;object-fit:cover;border-radius:10px}
 .foot{position:absolute;left:80px;right:80px;bottom:30px;display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--muted)}
-.dom{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:#fff;text-decoration:none;font:600 14px "JetBrains Mono",monospace;padding:7px 14px;border-radius:999px}
-.dom::before{content:"";width:8px;height:8px;border-radius:50%;background:#7ff5d6}
+.dom{color:var(--ink);font-weight:600;font-size:14px;text-decoration:none;border-bottom:1px solid var(--ink)}
 .grid{display:grid;gap:22px;flex:1;min-height:0}
 .crr{display:grid;gap:14px}
-.crr div{background:var(--bg);border-left:4px solid var(--accent);border-radius:8px;padding:14px 18px}
-.crr b{display:block;font-size:13px;font-family:"JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:4px}
+.crr div{border-top:1px solid var(--line);padding:12px 0 0}
+.crr b{display:block;font-size:14px;font-weight:700;margin-bottom:2px}
 .crr span{font-size:17px}
-.tag{display:inline-block;font:500 12px "JetBrains Mono",monospace;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:4px 9px;margin:0 6px 6px 0;color:var(--muted)}
+.tag{font-size:14px;color:var(--muted);margin-right:4px}.tag+.tag::before{content:"· ";}
 .card{background:var(--bg);border-radius:12px;padding:20px 22px;font-size:15.5px}
 .card h3{font-size:19px}
-.card .k{font-size:11px}
+.card .k{font-size:13px}
 .cap{font-size:13px;color:var(--muted);margin-top:6px}
 /* cover */
 .cover{background:var(--dark);color:#fff;padding:0;flex-direction:row}
@@ -38,9 +37,9 @@ img{display:block;object-fit:cover;border-radius:10px}
 .cover .r img{width:100%;height:100%;border-radius:0}
 .cover .r::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--dark) 0,transparent 30%)}
 .cover h1{font-size:84px}
-.cover .bigdom{margin-top:44px;display:inline-flex;flex-direction:column;gap:4px;align-self:flex-start;border:2px solid var(--accent);border-radius:14px;padding:16px 24px;text-decoration:none;color:#fff;background:rgba(11,143,116,.15)}
-.cover .bigdom span{font:500 12px "JetBrains Mono",monospace;letter-spacing:.16em;color:#7ff5d6}
-.cover .bigdom b{font:700 34px "JetBrains Mono",monospace;letter-spacing:-.01em}
+.cover .bigdom{margin-top:44px;display:flex;flex-direction:column;gap:2px;align-self:flex-start;text-decoration:none;color:#fff}
+.cover .bigdom span{font-size:14px;color:#93a1b3}
+.cover .bigdom b{font-size:36px;font-weight:700;border-bottom:2px solid #fff;padding-bottom:2px}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 .stats div{background:var(--bg);border-radius:12px;padding:18px 20px}
 .stats b{display:block;font-size:30px;letter-spacing:-.02em}
@@ -54,11 +53,11 @@ img{display:block;object-fit:cover;border-radius:10px}
 <!-- 1 cover -->
 <section class="s cover">
   <div class="l">
-    <span class="k" style="color:#7ff5d6">Portofolio · 2026</span>
+    <span class="k" style="color:#93a1b3">Portofolio · 2026</span>
     <h1 style="margin-top:18px">Cisa Valentino<br>Cahya Ramadhani</h1>
     <p style="font-size:24px;margin-top:22px;color:#c9d3df">IT Support · Network Engineer · Programmer</p>
     <p style="margin-top:10px;color:#93a1b3;max-width:620px">S1 Teknologi Informasi Telkom University Surabaya · IPK 3,97 Summa Cum Laude · 17 bulan staf infrastruktur &amp; jaringan kampus</p>
-    <a class="bigdom" href="https://cisavalentino.digital"><span>PORTOFOLIO LENGKAP &amp; SERTIFIKAT</span><b>cisavalentino.digital ↗</b></a>
+    <a class="bigdom" href="https://cisavalentino.digital"><span>Portofolio lengkap dan sertifikat</span><b>cisavalentino.digital</b></a>
     <p style="margin-top:28px;font-size:15px;color:#93a1b3">cisavalentinocahyar@gmail.com · linkedin.com/in/cisavalentino · github.com/cisavalentino · Surabaya, bersedia relokasi</p>
   </div>
   <div class="r"><img src="../site/img/fotobebas5.jpg" alt=""></div>
@@ -70,7 +69,7 @@ img{display:block;object-fit:cover;border-radius:10px}
     <img src="../site/img/foto-wisuda.jpg" alt="" style="width:100%;height:100%;object-position:top">
     <div style="display:flex;flex-direction:column">
       <span class="k">Halo, saya</span>
-      <h2 style="margin-bottom:18px">Menjaga sistem tetap jalan, lalu membangun alat agar tidak mudah rusak.</h2>
+      <h2 style="margin-bottom:18px">IT support dan jaringan, dengan kebiasaan mengotomasi.</h2>
       <p class="mut" style="font-size:18px">Lulusan S1 Teknologi Informasi dengan 17 bulan pengalaman sebagai staf infrastruktur di PuTI Telkom University Surabaya: menangani 2–4 tiket gangguan per hari di lingkungan berisi ±160 access point, ±300 CCTV, 24 switch, dan 4 server. Berlatar TKJ (peringkat 1 jurusan), bersertifikat BNSP, dan terbiasa membangun pipeline CI/CD, otomasi, serta aplikasi web.</p>
       <div style="margin-top:26px;display:grid;grid-template-columns:1fr 1fr;gap:14px">
         <div class="card"><span class="k">Pendidikan</span><h3 style="margin-top:6px">Telkom University Surabaya</h3><p class="mut">S1 Teknologi Informasi · 2022–2026<br>IPK 3,97 · Summa Cum Laude · Wisudawan Berprestasi</p></div>
@@ -90,7 +89,7 @@ img{display:block;object-fit:cover;border-radius:10px}
 <!-- 3 skills -->
 <section class="s">
   <span class="k">Keahlian</span>
-  <h2>Yang saya bawa ke tim.</h2>
+  <h2>Keahlian</h2>
   <div class="grid" style="grid-template-columns:repeat(4,1fr);flex:none">
     <div class="card"><span class="k">Jaringan &amp; Infrastruktur</span><p style="margin-top:10px">MikroTik RouterOS, TCP/IP, DNS, RADIUS, switching, wireless AP, CCTV/IP camera, NAS, troubleshooting LAN/WAN</p></div>
     <div class="card"><span class="k">IT Support</span><p style="margin-top:10px">Helpdesk &amp; penanganan tiket, troubleshooting hardware/software, inventaris aset, koordinasi vendor</p></div>
@@ -101,9 +100,6 @@ img{display:block;object-fit:cover;border-radius:10px}
     <div class="card"><span class="k">Sertifikasi</span><h3 style="margin-top:8px">BNSP Junior Network Administrator</h3><p class="mut">IBM SkillsBuild (Granite, Software Dev) · Samsung Innovation Campus</p></div>
     <div class="card"><span class="k">Bahasa</span><h3 style="margin-top:8px">Indonesia · Inggris</h3><p class="mut">EPrT 507 (2025)</p></div>
     <div class="card"><span class="k">Soft skill</span><h3 style="margin-top:8px">Troubleshooting sistematis</h3><p class="mut">Komunikasi dengan pengguna &amp; vendor, mengajar, memimpin kepanitiaan</p></div>
-  </div>
-  <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:12px;flex:1;min-height:0;margin-top:22px">
-    <img src="../site/img/puti2.jpg" alt="" style="width:100%;height:100%"><img src="../site/img/asprak2.jpg" alt="" style="width:100%;height:100%"><img src="../site/img/icares2.jpg" alt="" style="width:100%;height:100%"><img src="../site/img/edgetani.jpg" alt="" style="width:100%;height:100%"><img src="../site/img/hima2.jpg" alt="" style="width:100%;height:100%">
   </div>
   <div class="foot"><span>Cisa Valentino · Keahlian</span><a class="dom" href="https://cisavalentino.digital">cisavalentino.digital</a></div>
 </section>
@@ -156,7 +152,7 @@ img{display:block;object-fit:cover;border-radius:10px}
 <!-- 6 Asprak + magang -->
 <section class="s">
   <span class="k">Pengalaman · 2023 – 2026</span>
-  <h2>Mengajar dan membangun.</h2>
+  <h2>Asisten praktikum dan magang</h2>
   <div class="grid" style="grid-template-columns:1fr 1fr;gap:28px">
     <div style="display:flex;flex-direction:column;gap:14px;min-height:0">
       <div style="display:grid;grid-template-columns:1.4fr 1fr;gap:12px;flex:1;min-height:0">
@@ -178,7 +174,7 @@ img{display:block;object-fit:cover;border-radius:10px}
   <div class="grid" style="grid-template-columns:1fr 1fr;gap:48px">
     <div>
       <span class="k">IT operations · Proyek baru 2026</span>
-      <h2>Situs ini dideploy oleh pipeline-nya sendiri.</h2>
+      <h2>Pipeline CI/CD untuk situs portofolio</h2>
       <div class="crr">
         <div><b>Cek otomatis</b><span>Setiap push: semua tautan &amp; gambar harus ada, setiap gambar wajib punya teks alternatif. Gagal = tidak ada deploy.</span></div>
         <div><b>Deploy aman</b><span>rsync lewat SSH memakai user khusus tanpa sudo, kunci SSH dibatasi, hanya bisa menulis ke satu folder.</span></div>
@@ -187,23 +183,23 @@ img{display:block;object-fit:cover;border-radius:10px}
     </div>
     <div style="display:flex;flex-direction:column;justify-content:center;gap:16px">
       <div style="background:var(--dark);color:#c9d3df;border-radius:14px;padding:28px;font:500 16px/2 'JetBrains Mono',monospace">
-        <span style="color:#7ff5d6">git push</span> main<br>
+        <span style="color:#93a1b3">git push</span> main<br>
         &nbsp;└─ <span style="color:#fff">check</span> &nbsp;tools/check.py ✓<br>
         &nbsp;└─ <span style="color:#fff">deploy</span> rsync → server Linux ✓<br>
         &nbsp;└─ <span style="color:#fff">verify</span> sha256 cocok ✓<br>
-        <span style="color:#7ff5d6">→ https://cisavalentino.digital</span>
+        <span style="color:#93a1b3">→ https://cisavalentino.digital</span>
       </div>
       <div><span class="tag">GitHub Actions</span><span class="tag">Linux</span><span class="tag">SSH</span><span class="tag">Caddy</span><span class="tag">Python</span></div>
       <p class="mut" style="font-size:15px">Repositori: github.com/cisavalentino/portfolio</p>
     </div>
   </div>
-  <div class="foot"><span>Bukti langsung: situs ini sendiri</span><a class="dom" href="https://cisavalentino.digital">cisavalentino.digital</a></div>
+  <div class="foot"><span>Cisa Valentino · CI/CD</span><a class="dom" href="https://cisavalentino.digital">cisavalentino.digital</a></div>
 </section>
 
 <!-- 8 Web apps -->
 <section class="s">
   <span class="k">Aplikasi bisnis &amp; otomasi</span>
-  <h2 style="margin-bottom:22px">Dipakai, bukan sekadar demo.</h2>
+  <h2 style="margin-bottom:22px">Aplikasi bisnis dan otomasi</h2>
   <div class="grid" style="grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:auto auto;gap:16px;flex:none">
     <div class="card" style="grid-row:span 2;padding:0;overflow:hidden;background:var(--bg)">
       <img src="../site/img/kasirkuy.jpg" alt="" style="width:100%;height:230px;border-radius:0;object-position:left top">
@@ -243,7 +239,7 @@ img{display:block;object-fit:cover;border-radius:10px}
 <!-- 10 Organization -->
 <section class="s">
   <span class="k">Organisasi &amp; kegiatan</span>
-  <h2 style="margin-bottom:22px">Di luar kelas.</h2>
+  <h2 style="margin-bottom:22px">Organisasi dan kegiatan</h2>
   <div class="grid" style="grid-template-columns:repeat(4,1fr);gap:16px">
     <div style="display:flex;flex-direction:column;min-height:0"><img src="../site/img/quadralink.jpg" alt="" style="width:100%;flex:1;min-height:0"><h3 style="margin-top:12px;font-size:18px">Ketua Pelaksana QuadraLinks 2025</h3><p class="cap">Industrial gathering, lomba IT, sertifikasi SMK · juga Explo-IT 2024</p></div>
     <div style="display:flex;flex-direction:column;min-height:0"><img src="../site/img/hima1.jpg" alt="" style="width:100%;flex:1;min-height:0"><h3 style="margin-top:12px;font-size:18px">Ketua Dept. Riset &amp; Teknologi HMTI</h3><p class="cap">Himpunan Mahasiswa Teknologi Informasi, 2025</p></div>
@@ -262,7 +258,7 @@ img{display:block;object-fit:cover;border-radius:10px}
     </div>
     <div style="display:flex;flex-direction:column">
       <span class="k">Pencapaian &amp; sertifikat</span>
-      <h2 style="margin-bottom:16px">24 sertifikat, semua bisa dicek.</h2>
+      <h2 style="margin-bottom:16px">Pencapaian dan sertifikat</h2>
       <p class="mut" style="font-size:16px;margin-bottom:18px">Summa Cum Laude IPK 3,97 · Juara 3 International Brain Challenge 2025 · Finalis PIM 2025 · CTF I-FEST#13 · Juara 3 Olimpiade Cyber Security &amp; IoT 2021 · LKS SMK ITNSA 2022 · Beasiswa APERTI BUMN</p>
       <div class="certs">
         <img src="../site/cert/bnsp-jna.jpg" alt=""><img src="../site/cert/wisudawan.jpg" alt=""><img src="../site/cert/icosi.jpg" alt=""><img src="../site/cert/hki.jpg" alt="">
@@ -278,10 +274,10 @@ img{display:block;object-fit:cover;border-radius:10px}
 <!-- 12 closing -->
 <section class="s cover">
   <div class="l">
-    <span class="k" style="color:#7ff5d6">Terima kasih</span>
-    <h1 style="margin-top:18px">Mari bicara.</h1>
+    <span class="k" style="color:#93a1b3">Terima kasih</span>
+    <h1 style="margin-top:18px">Terima kasih</h1>
     <p style="font-size:22px;margin-top:20px;color:#c9d3df;max-width:640px">Terbuka untuk posisi IT Support, Network Engineer, dan IT Infrastructure.</p>
-    <a class="bigdom" href="https://cisavalentino.digital"><span>LIHAT SEMUA PROYEK, FOTO &amp; SERTIFIKAT</span><b>cisavalentino.digital ↗</b></a>
+    <a class="bigdom" href="https://cisavalentino.digital"><span>Semua proyek, foto, dan sertifikat</span><b>cisavalentino.digital</b></a>
     <p style="margin-top:30px;font-size:18px;line-height:1.9;color:#c9d3df">cisavalentinocahyar@gmail.com<br>linkedin.com/in/cisavalentino<br>github.com/cisavalentino</p>
   </div>
   <div class="r"><img src="../site/img/kenal-telu.jpg" alt=""></div>
