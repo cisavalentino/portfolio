@@ -36,8 +36,8 @@ jobs:
         run: rsync -az --delete -e "ssh -i ~/.ssh/deploy -o IdentitiesOnly=yes" site/ "${{ secrets.DEPLOY_TARGET }}:/var/www/portfolio/"
       - name: Verify deployed files match the commit
         run: |
-          local_sum=$(cd site && find . -type f -print0 | sort -z | xargs -0 sha256sum | sha256sum)
+          local_sum=$(cd site && find . -type f -print0 | LC_ALL=C sort -z | xargs -0 sha256sum | sha256sum)
           remote_sum=$(ssh -i ~/.ssh/deploy -o IdentitiesOnly=yes "${{ secrets.DEPLOY_TARGET }}" \
-            'cd /var/www/portfolio && find . -type f -print0 | sort -z | xargs -0 sha256sum | sha256sum')
+            'cd /var/www/portfolio && find . -type f -print0 | LC_ALL=C sort -z | xargs -0 sha256sum | sha256sum')
           echo "local  $local_sum"; echo "remote $remote_sum"
           test "$local_sum" = "$remote_sum"
